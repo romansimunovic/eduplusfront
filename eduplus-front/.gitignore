@@ -1,0 +1,66 @@
+# --- EduPlus Institutional Frontend ---
+
+# Build & Distribution
+node_modules/
+dist/
+dist-ssr/
+build/
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Logs & Debugging
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+pcache/
+.eslintcache
+.stylelintcache
+
+# Environment & Secrets (CRITICAL)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+
+# IDE & Editor specific
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.iws
+*.iml
+*.ipr
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing
+/coverage
+/.nyc_output
+
+# Temporary Files
+.cache/
+.parcel-cache/
+.next/
+.turbo/
+out/
+
+# TypeScript
+*.tsbuildinfo
+
+# Lockfiles (Optional: Keep one, ignore others if switching managers)
+# yarn.lock
+# package-lock.json
+# pnpm-lock.yaml
